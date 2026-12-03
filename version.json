@@ -1,6 +1,19 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1.0",
-  "apkUrl": "https://github.com/Marcosviper619/biotrack-releases",
-  "notes": "Versão inicial instalada."
+  "versionCode": 3,
+  "versionName": "1.2.0",
+  "title": "Dieta Automática & Carga Inicial",
+  "apkUrl": "COLE_AQUI_O_LINK_DO_APK",
+  "notes": "• Novo editor completo de Dieta com troca automática por dia da semana\n• Exercícios sem carga (0 kg) agora definem carga inicial sem gerar falso aumento\n• Gráficos de progressão e exercícios de peso corporal corrigidos",
+  "highlights": {
+    "novidades": [
+      "Novo editor unificado de Dieta com agendamento automático por dia da semana",
+      "Aviso de atualização agora mostra todas as novidades estruturadas antes de baixar"
+    ],
+    "melhorias": [
+      "Exercícios cadastrados com 0 kg aparecem como 'Ficha: a definir' sem gerar falso aumento de carga"
+    ],
+    "correcoes": [
+      "Gráficos de evolução protegidos contra carga inicial zerada e rótulos limpos para peso corporal"
+    ]
+  }
 }

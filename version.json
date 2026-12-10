@@ -1,18 +1,19 @@
 {
-  "versionCode": 4,
-  "versionName": "1.3.0",
-  "title": "Ciclos de Treino & Novo Tatame",
-  "apkUrl": "https://github.com/Marcosviper619/biotrack-releases/releases/download/biotrack_v1_3_0/BioTrack-v1.3.0.apk",
-  "notes": "• Pastas/Ciclos de Treino com duração, arquivamento e comparativo de evolução corporal\n• Aba Tatame (Jiu-Jitsu) renovada com cadastros e diário integrado\n• Medidas corporais com data retroativa e comparação mais precisa",
+  "versionCode": 1,
+  "versionName": "1.4.0",
+  "title": "Beta Fechado, Nuvem e Nova Experiência",
+  "apkUrl": "https://github.com/Marcosviper619/biotrack-releases/releases/download/v1.4.0/BioTrack-v1.4.0.apk",
+  "notes": "• Acesso exclusivo por código pessoal e central de Sugestões e Reportar Bugs\n• Sincronização na nuvem entre dispositivos usando chave privada\n• Reordenação rápida de exercícios direto na ficha sem precisar excluir\n• Guia inicial interativo e Perfil Exemplo para novos usuários\n• Tela de Configurações reorganizada por categorias com visual limpo e ícones de ajuda (i)\n• Remoção de termos técnicos e confirmações de segurança antes de excluir itens",
   "highlights": {
     "novidades": [
-      "Pastas de Treino (Ciclos): organize fichas por período, arquive ciclos antigos e acompanhe a evolução de cargas e medidas",
-      "Aba Tatame (Jiu-Jitsu): cadastro de academias, mestres e parceiros (com faixa e graus) e rolas/posições integrados ao Diário",
-      "Treinos e dietas pré-carregados automaticamente nos perfis"
+      "Acesso exclusivo por código pessoal e central de Sugestões e Reportar Bugs",
+      "Sincronização na nuvem entre dispositivos usando chave privada",
+      "Reordenação rápida de exercícios direto na ficha sem precisar excluir",
+      "Guia inicial interativo e Perfil Exemplo para novos usuários"
     ],
     "melhorias": [
-      "Medidas corporais aceitam data retroativa e comparam cada métrica de forma independente no Relatório do Ciclo",
-      "Posições registradas no Diário do Tatame sincronizam automaticamente com a aba Posições"
+      "Tela de Configurações reorganizada por categorias com visual limpo e ícones de ajuda (i)",
+      "Remoção de termos técnicos e confirmações de segurança antes de excluir itens"
     ],
     "correcoes": []
   }
